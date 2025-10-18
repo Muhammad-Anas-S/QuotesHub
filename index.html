@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Quotes Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>QuotesHub</h1>
+    </div>
+
+    <div class="container">
+        <div class="quotes-container">
+            <h2>Life</h2>
+            <h5>Ellen Hopkins</h5>
+            <p>Sometimes the little things in life mean the most.</p>
+            <button onclick="deletebutton(event)">Delete</button>
+        </div>
+    </div>
+
+    <div class="popup"></div>
+
+    <div class="popup-display">
+        <h2>Add Quotes</h2>
+        <form>
+            <input type="text" placeholder="Quote Title" id="title-input">
+            <input type="text" placeholder="Quote Author" id="author-input">
+            <textarea placeholder="Enter Quotes" id="quote-input"></textarea>
+            <button id="add-quote">ADD</button>
+            <button id="cancel-quote">CANCEL</button>
+        </form> 
+    </div>
+
+    <button  class="add-btn" id="add-popup-btn">+</button>
+    <script src="script.js"></script>
+</body>
+</html>

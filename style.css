@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgba(255, 255, 255, 0.904);
+}
+
+.navbar{
+    background-color: rgb(255, 73, 103);
+    color: rgba(0, 0, 0, 0.952);
+    padding: 10px;
+}
+
+.container{
+    padding: 10px;
+
+}
+
+.quotes-container{
+    margin: 30px;
+    padding: 15px;
+    width: 25%;
+    color: white;
+    background-color: black;
+    border-radius: 15px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.quotes-container h2{
+    color: rgb(255, 73, 103);
+}
+
+.quotes-container h5{
+    margin-top: 5px
+}
+
+
+
+.quotes-container button{
+    margin-top: 6px;
+    background-color:  rgb(255, 73, 103);
+    border-radius: 10px;
+    border: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+.add-btn{
+    background-color:  rgb(255, 73, 103);
+    border: none;
+    color: black;
+    border-radius: 100%;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-bottom: 18px;
+    padding-top: 18px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    font-size: 30px;
+}
+
+.popup{
+    background-color: black;
+    opacity: 0.8;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: none;
+}
+
+.popup-display{
+    background-color:  rgb(255, 73, 103);
+    width: 30%;
+    padding: 40px;
+    border-radius: 10px;
+    position: absolute;
+    top: 30%;
+    left: 32%;
+    z-index: 2;
+    display: none;
+}
+
+.popup-display h2{
+    text-align: center;
+    margin-bottom: 7px;
+}
+
+.popup-display input{
+    background-color: transparent;
+    font-size:16px;
+    border: none;
+    border-bottom: 2px solid black;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+}
+
+.popup-display textarea{
+    border-radius: 5px;
+    border: 2px solid black;
+    background-color: transparent;
+    font-size: 16px;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+}
+
+.popup-display input::placeholder{
+    color: black;
+}
+
+.popup-display textarea::placeholder{
+    color: black;
+}
+
+.popup-display button{
+    background-color: black;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+.popup-display input:focus{
+    outline: none;
+}
+
+.popup-display textarea:focus{
+    outline: none;
+}
